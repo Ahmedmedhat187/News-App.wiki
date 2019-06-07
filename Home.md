@@ -19,3 +19,4 @@ I use in this project:
 7 - Load image from internet using **Picasso** library
 
 8 - using **SettingPreferenceFragment** to change url and change JSON response
+
