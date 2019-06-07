@@ -21,4 +21,4 @@ I use in this project:
 8 - using **SettingPreferenceFragment** to change url and change JSON response
 
 
-![News app](https://drive.google.com/open?id=1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF)
+![News app](https://drive.google.com/file/d/1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF/view?usp=sharing)
