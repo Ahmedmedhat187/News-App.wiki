@@ -22,3 +22,5 @@ I use in this project:
 
 
 ![News app](https://drive.google.com/file/d/1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF/view?usp=sharing)
+
+[News app](https://drive.google.com/file/d/1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF/view?usp=sharing)
