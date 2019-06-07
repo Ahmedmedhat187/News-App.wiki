@@ -20,3 +20,5 @@ I use in this project:
 
 8 - using **SettingPreferenceFragment** to change url and change JSON response
 
+
+
