@@ -22,3 +22,4 @@ I use in this project:
 
 
 
+![demo](https://raw.githubusercontent.com/Ahmedmedhat187/News-App/master/News%20app%20demo.gif)
