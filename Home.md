@@ -19,8 +19,3 @@ I use in this project:
 7 - Load image from internet using **Picasso **library
 
 8 - using **SettingPreferenceFragment** to change url and change JSON response
-
-
-![News app](https://drive.google.com/file/d/1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF/view?usp=sharing)
-
-[News app](https://drive.google.com/file/d/1OLWZKnNnO9MZ8-5P2SMb3nBrpGjuhcoF/view?usp=sharing)
